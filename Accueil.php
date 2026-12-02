@@ -80,8 +80,8 @@
                         <div class="petit_definition">
                             <div class="etat">
                                 <h2><?= htmlspecialchars($projet['titre']) ?></h2>
-                                <p class="<?php if ($projet['etat'] == "encore"): ?> encore <?php else: ?> termine <?php endif; ?>">
-                                    <?= htmlspecialchars($projet['etat']) ?>
+                                <p class="<?= str_replace(' ','_',get_status_projes($projet)) ?>">
+                                    <?= htmlspecialchars(get_status_projes($projet)) ?>
                                 </p>
                             </div>
                             <p class="defene"><?= htmlspecialchars(mb_substr($projet['defene'], 0, 200)) ?></p>
